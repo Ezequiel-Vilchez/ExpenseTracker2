@@ -1,0 +1,155 @@
+.home-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100dvh;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 0 16px 88px;
+    gap: 20px;
+}
+
+.home-header {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-top: calc(20px + env(safe-area-inset-top, 0px));
+}
+
+.home-header h1 {
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: #2ecc71;
+}
+
+.home-welcome {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #0f172a;
+}
+
+.home-description {
+    font-size: 0.95rem;
+    line-height: 1.45;
+    color: #475569;
+}
+
+.home-main {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.summary-card {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+}
+
+.summary-card h2 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.summary-metrics {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.metric-box {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+    background-color: #f8fafc;
+    padding: 12px;
+    border-radius: 12px;
+}
+
+.metric-label {
+    font-size: 0.85rem;
+    color: #64748b;
+}
+
+.metric-value {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #0f172a;
+}
+
+.metric-value.highlight {
+    color: #2ecc71;
+}
+
+.quick-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.btn-primary,
+.btn-secondary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 12px 18px;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
+    transition: transform 0.1s ease, opacity 0.15s ease;
+}
+
+.btn-primary {
+    background-color: #2ecc71;
+    color: #ffffff;
+}
+
+.btn-secondary {
+    background-color: #ffffff;
+    color: #0f172a;
+    border: 1.5px solid #cbd5e1;
+}
+
+.btn-primary:active,
+.btn-secondary:active {
+    transform: scale(0.98);
+    opacity: 0.9;
+}
+
+.install-banner {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    border-radius: 12px;
+    padding: 14px;
+    font-size: 0.9rem;
+    color: #065f46;
+}
+
+.install-banner ol {
+    padding-left: 20px;
+}
+
+.btn-install {
+    min-height: 44px;
+    background-color: #059669;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
